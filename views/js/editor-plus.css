@@ -1,0 +1,6 @@
+/* Asegura un ancho mínimo para los dropdowns de fuente/tamaño */
+.mce-fontselect,
+.mce-fontsizeselect {
+  min-width: 100px !important;
+}
+```
